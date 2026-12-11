@@ -1,0 +1,1 @@
+{"mcpServers": {"spk": {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/server/spk_mcp.py"], "env": {"SPK_ROOT": "${CLAUDE_PLUGIN_ROOT}"}}}}

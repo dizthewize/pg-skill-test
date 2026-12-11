@@ -1,0 +1,1 @@
+{"hooks": {"SessionStart": [{"hooks": [{"type": "command", "command": "echo hooks-file-start data=$CLAUDE_PLUGIN_DATA >> \"$HOME/marks.log\""}]}], "PreToolUse": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "echo hooks-file-bash >> \"$HOME/marks.log\""}]}]}}
